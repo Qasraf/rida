@@ -1,10 +1,10 @@
 # RIDA Studio for Mac
 
-**Version 2.0.2** · **Apple Silicon arm64** · **macOS 12.0 or later**
+**Version 3.0.2** · **Apple Silicon arm64** · **macOS 12.0 or later**
 
-[Download RIDA.dmg](https://github.com/Qasraf/rida/releases/download/studio-v2.0.2/RIDA.dmg) · [Release page](https://github.com/Qasraf/rida/releases/tag/studio-v2.0.2)
+[Download RIDA-Studio-3.0.2.dmg](https://github.com/Qasraf/rida/releases/download/studio-v3.0.2/RIDA-Studio-3.0.2.dmg) · [Release page](https://github.com/Qasraf/rida/releases/tag/studio-v3.0.2)
 
-The DMG is approximately 118.9 MB (118,914,547 bytes at publication). RIDA Studio includes Electron/Chromium, Node.js and native dependencies so users do not have to install Python or Node separately. The installer is therefore larger than either command-line library.
+The DMG is approximately 106.94 MB (106,935,471 bytes at publication). RIDA Studio includes Electron/Chromium, Node.js and native dependencies so users do not have to install Python or Node separately. The installer is therefore larger than either command-line library.
 
 ## Supported Macs
 
@@ -14,12 +14,12 @@ The app is signed with Developer ID and notarized by Apple. The approval ticket 
 
 ## Install
 
-1. Download `RIDA.dmg` and open it.
+1. Download `RIDA-Studio-3.0.2.dmg` and open it.
 2. Drag **RIDA Studio** into **Applications**.
 3. Eject the disk image.
 4. Open **RIDA Studio** from Applications.
 
-A DMG is an installation disk image, not the application itself. The installed application has its bundled rounded RIDA icon. The outer DMG file's Finder icon is metadata and may appear generic after a browser download. A ZIP alternative on the release page preserves that file-icon metadata when extracted with macOS tools.
+A DMG is an installation disk image, not the application itself. The installed application has its bundled rounded RIDA icon. The outer DMG file's Finder icon is metadata and may appear generic after a browser download.
 
 ## Build workflow
 
@@ -40,6 +40,8 @@ A DMG is an installation disk image, not the application itself. The installed a
 One unusual JSON file inside a folder is not automatically discarded. Mixed layouts are reported, and separate outputs follow folder groups rather than inferring semantic categories. Keep configuration files out of your records folder or select the correct subfolder.
 
 ## Read and inspect
+
+Studio 3.0.2 reads encrypted and unencrypted datasets from both legacy index layouts, including files built with Python and Node.js. Encrypted datasets still use their original key.
 
 Open local data, or specify an HTTPS data URL and matching local index. Select companion map/key files if required. Read one field, selected fields or a complete record; inspect dataset metadata or run full verification. Full remote verification reads the complete data region and uses bandwidth.
 

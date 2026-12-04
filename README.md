@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/rida.png" width="112" alt="RIDA logo"></p>
 <h1 align="center">RIDA</h1>
 <p align="center"><strong>Range Indexed Data Access</strong><br>A big file. One small read.</p>
-<p align="center"><a href="https://rida.qasra.org">Website</a> · <a href="https://pypi.org/project/rida-format/3.0.2/">Python / PyPI</a> · <a href="https://www.npmjs.com/package/rida-format/v/3.0.2">Node.js / npm</a> · <a href="https://github.com/Qasraf/rida/releases/tag/studio-v2.0.2">Download for Mac</a></p>
+<p align="center"><a href="https://rida.qasra.org">Website</a> · <a href="https://pypi.org/project/rida-format/3.0.2/">Python / PyPI</a> · <a href="https://www.npmjs.com/package/rida-format/v/3.0.2">Node.js / npm</a> · <a href="https://github.com/Qasraf/rida/releases/tag/studio-v3.0.2">Download for Mac</a></p>
 
 Turn JSON records into a static dataset. Its index finds the stored value your application needs, and the reader retrieves that value from disk or through an ordinary HTTP byte-range request. A field can be a sentence, a complete translated help page, a product description, or a nested JSON object.
 
@@ -11,7 +11,7 @@ Turn JSON records into a static dataset. Its index finds the stored value your a
 | --- | --- | --- | --- |
 | Python library and CLI | `pip install rida-format` | [3.0.2](https://pypi.org/project/rida-format/3.0.2/) | Python 3.10+; encryption included |
 | Node.js library and CLI | `npm install rida-format` | [3.0.2](https://www.npmjs.com/package/rida-format/v/3.0.2) | Node.js 20+; npm / npx |
-| RIDA Studio | [RIDA.dmg](https://github.com/Qasraf/rida/releases/download/studio-v2.0.2/RIDA.dmg) | 2.0.2 | macOS on Apple Silicon; see [requirements](docs/MAC-APP.md) |
+| RIDA Studio | [RIDA-Studio-3.0.2.dmg](https://github.com/Qasraf/rida/releases/download/studio-v3.0.2/RIDA-Studio-3.0.2.dmg) | 3.0.2 | macOS on Apple Silicon; see [requirements](docs/MAC-APP.md) |
 
 The package name is **rida-format** on both registries. Python imports `rida`; Node.js imports `rida-format`. npx runs the Node command; it is not a separate format or product. Edition versions are independent.
 
@@ -61,7 +61,7 @@ Run the Python and Node build examples in separate directories, or choose differ
 
 ### Mac app
 
-Open [RIDA.dmg](https://github.com/Qasraf/rida/releases/download/studio-v2.0.2/RIDA.dmg), drag **RIDA Studio** into **Applications**, then launch it. Choose a JSON file or folder, scan it, configure the output, and build. **Auto setup scans and suggests; applying a suggestion does not start a build.**
+Open [RIDA-Studio-3.0.2.dmg](https://github.com/Qasraf/rida/releases/download/studio-v3.0.2/RIDA-Studio-3.0.2.dmg), drag **RIDA Studio** into **Applications**, then launch it. Choose a JSON file or folder, scan it, configure the output, and build. **Auto setup scans and suggests; applying a suggestion does not start a build.**
 
 ## What happens during a read?
 
